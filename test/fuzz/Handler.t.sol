@@ -80,6 +80,7 @@ contract Handler is Test {
         }
         dsce.redeemCollateral(address(collateral), amountCollateral);
     }
+
     //This breals the invariant
     // function updateCollateralPrice(uint96 newPrice) public {
     //     int256 newPriceInt = int256(uint256(newPrice));
